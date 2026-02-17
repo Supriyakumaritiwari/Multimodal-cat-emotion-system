@@ -72,11 +72,11 @@ pids
 *.seed
 *.pid.lock
 
-# ML Models (if they're too large for git)
-*.keras
-*.h5
-*.pkl
-*.joblib
+# ML Models (commented out - we want to include our trained models)
+# *.keras
+# *.h5
+# *.pkl
+# *.joblib
 
 # Temporary files
 temp/
